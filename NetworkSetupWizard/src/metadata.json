@@ -1,0 +1,4 @@
+{
+    "name": "Responsive Multi-Step Form",
+    "description": "A responsive multi-step form application built with React, TypeScript, and Tailwind CSS. It allows users to fill out a complex form in a series of manageable steps, with a progress stepper and navigation controls. The UI is designed to be fully responsive across all devices."
+}
